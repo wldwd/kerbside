@@ -1,5 +1,94 @@
 [
  {
+  "title": "Sydney council digs up the kerb in push to cool its streets",
+  "link": "https://www.abc.net.au/news/2026-11-29/city-of-sydney-council-digs-up-car-parking-for-street-trees/107430594",
+  "summary": "Kerbside parking spaces are set to be ripped up across Sydney’s inner city and replaced with trees in a bid to shade and cool its streets and improve public health.",
+  "published": "2026-11-28T22:33:15+00:00",
+  "first_seen": "2026-11-29T01:02:00+00:00",
+  "source": "ABC News NSW",
+  "found_via": "ABC News NSW",
+  "source_type": "News",
+  "filter": true,
+  "fixed_region": "NSW",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [
+   "Greening"
+  ],
+  "tags": [
+   "Parking",
+   "Greening"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "Have your say in the Livingstone Shire Planning Scheme review",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnVIQV9SOVB1SkUyLUdBeklyd1VZUzU2R1poMXN0UHpXYXJEZFF6S1pkTDB1alpVN2JkVFdGcHZqcHlTUkRmWFBGX1JnYk8xaFIzNkcyZlJzWTdlbFk1YW5UVC01Zk1Nc0NBX3pvMUZ4YjZTSm0tdlVGOTJodTZlVGVQZjJJamo4SXdtWER6Wi1nUnFscVR2ZlpyUDJXcjZPUEtj?oc=5",
+  "summary": "Have your say in the Livingstone Shire Planning Scheme review Central Queensland Today",
+  "published": "2026-11-28T20:07:29+00:00",
+  "first_seen": "2026-11-29T01:02:19+00:00",
+  "source": "Central Queensland Today",
+  "found_via": "Google News - Planning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://cqtoday.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Planning"
+  ],
+  "tags": [
+   "Planning"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "Trukie tasered after e-scooter car chase",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ0dPY1FmRmNXY3lrdEdTM0NNU3RlMlVZQi1NdUdxaXFocUlWbEFpVDV0UkZDWUZ4aWxSbnhHei1rbEZzMjRkUVJRRUVldEZKRGJ0dUpTVjRnT1otbGVKSHZNcnRPczRRaW9NbkdzMGY5Uk5mUWJLa0xmUTR3UUdsbUpaYzFaSzFTZzF6emdiRmVuWFpKQWExZWxKX3JxUXlMSlYySEhwRWxHXzZvck41aUE1SzhJY1Q2dlNSdm90bDZ3UHBWdW5IQlB0TUs5RXNGN3RqN2dtMHFLaU5INGoyMUhsVWEzZWFiT2ZsNkxQYWVnUHprSHVxLWxqVEdQVWVhblJQOVpCc0VzWW8?oc=5",
+  "summary": "Trukie tasered after e-scooter car chase The Courier Mail",
+  "published": "2026-11-28T19:12:26+00:00",
+  "first_seen": "2026-11-29T01:02:14+00:00",
+  "source": "The Courier Mail",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.couriermail.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Micromobility"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVXhTMnJQM0tjaHpMTnFmcVAycjhHcHJYS1pNMGFDaW4tTnBWNVhLQUM3djdlUTMzSnl4ZjJtM2QtVXJqWmpRb3JHcVA2WTRUWlFTN0xaMXlfYkFfN0VHcUhoOE5GV2dNV0J2V21GcE9IQQ?oc=5",
+  "summary": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair The Urbanist",
+  "published": "2026-11-28T19:01:04+00:00",
+  "first_seen": "2026-11-29T01:02:24+00:00",
+  "source": "The Urbanist",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theurbanist.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
+ },
+ {
   "title": "The overlooked corner of New Zealand that deserves a detour",
   "link": "https://www.watoday.com.au/traveller/inspiration/the-overlooked-corner-of-new-zealand-that-deserves-a-detour-20261129-p61fob.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
   "summary": "A cycling tour on the North Island reveals an unexplored landscape of volcanic plateaus and mighty rivers.",
@@ -1598,6 +1687,25 @@
   ],
   "regions": [
    "WA"
+  ]
+ },
+ {
+  "title": "A Car-Free Cycle Across an Entire Country",
+  "link": "https://urbancyclinginstitute.substack.com/p/a-car-free-cycle-across-an-entire",
+  "summary": "South Korea’s Cross-Country Trail",
+  "published": "2026-11-25T16:03:12+00:00",
+  "first_seen": "2026-11-29T01:02:13+00:00",
+  "source": "Urban Cycling Institute",
+  "found_via": "Urban Cycling Institute",
+  "source_type": "Research",
+  "filter": false,
+  "fixed_region": "International",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
   ]
  },
  {
