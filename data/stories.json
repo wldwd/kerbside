@@ -1,5 +1,798 @@
 [
  {
+  "title": "I’m a wheelchair user and have had no lift in my building for weeks",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk0tMU1qNzhhM3BrS2piTTMyQkFjeG9KUW5LS0F0U2lvVVJJVkFRQ0hGbWJmQmVBYmh6amJWcS1fTkQ3Z0FBMDdPZElvc0RFcmNCcDNBVW51eUtITmtuT1ZBVFpYbllfcEt1Z2tQVDJQUEFHQTFNejBvMlFBcG5XUUlNTjZ1V0E2X2RDb0dqb3pjVlh0RnZfTWNpVXc5ZmpKaW9FZlNESVN6RFEyTlFvbnlB?oc=5",
+  "summary": "I’m a wheelchair user and have had no lift in my building for weeks The Guardian",
+  "published": "2026-12-01T08:09:00+00:00",
+  "first_seen": "2026-12-01T09:15:43+00:00",
+  "source": "The Guardian",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theguardian.com",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Pedestrian crossings planned for Kenilworth town centre",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVGRIandNUmlFdHBrRm5fMGNpaFltcy1XOVVkcjBYRGtxT1Itb2JKeWJuSnJBZG5ZWWpVV2dBWk1mNHMzUEZMd0NnYTE3YWkxSktQcFZUZVJtMXFiTHVIZzFNWmt2N041MUhHYmxpTFowZ3B2eTVHR2VMd3VsdVFaUTdSM2lEUVFUbGNxQ0pQeHBqNXl2cGNvTU9ZMmxGX19yZVVuRkdsaUNJMEhZ?oc=5",
+  "summary": "Pedestrian crossings planned for Kenilworth town centre The Sunshine Valley Gazette",
+  "published": "2026-12-01T06:53:19+00:00",
+  "first_seen": "2026-12-01T09:15:39+00:00",
+  "source": "The Sunshine Valley Gazette",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.sunshinevalleygazette.com.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "Walking",
+   "High Streets"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Heran Files Midrise Plans to Tap Brisbane’s Urban Infill Boom",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUEk1dVhpaHdYNzlnT0FFN1g1MjdvTEhXUzdUWVA4M243VDU3ZDJhZ1V3V29NQTloeFpGeTVyWHBDUUd3ZVBhbzBvVkN6YmJVQS0yZHE1Xy1EVm9KSEM4b3pQVmFfbklvSXZJamdJak9Yd0JIWk5vTjJXOHljT1dDRlplcU0xdEEzU25jbG13a2czNnFya2YyQlYwRTF0QWJUX1lfQXBkVkxJUQ?oc=5",
+  "summary": "Heran Files Midrise Plans to Tap Brisbane’s Urban Infill Boom The Urban Developer",
+  "published": "2026-12-01T06:19:15+00:00",
+  "first_seen": "2026-12-01T09:15:42+00:00",
+  "source": "The Urban Developer",
+  "found_via": "Google News - Housing",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theurbandeveloper.com",
+  "google_news": true,
+  "search_tags": [
+   "Housing"
+  ],
+  "tags": [
+   "Housing"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "Speed limit change rejected",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXp6RXFXVzFOOTVlYXEyRXNMbXI3NFNxNFRua1RCcDk3ZmRtSFVtSi11eEhWaUl5bVRuZDdNRW85WklHMHBCVzVOMHZNQjlwVFk3ZWN4Z0xfcElHcEplMVh5WkNpVWZsLV9UZUJxbUlKWTlLdHNya1I3S2F3bkhUamFaSQ?oc=5",
+  "summary": "Speed limit change rejected The Recorder",
+  "published": "2026-12-01T06:01:17+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "The Recorder",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://portpirierecorder.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Police search for man after alleged assault on 13-year-old e-bike rider",
+  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPc0loWWRDVUtEYzFDa2Q4aU1ueHZIQWI4UTQ0WndUT24yVW5jNlRLTUVDbzJORFJsbVVEUWtaeWtseS02NVJhak9sMmpBOEtXTDQwYzYxcWtPdkRJZlRGUndzTm1CSFliRmtWWnNsVVVuQVpkMzhEWHhfRklITEZ6TE5oU0Riay05OVJ5Z1M0S1V6LWRPY3JmanlobGw0R0FpOFZxVXdrSUIxR1RoUGI4Z3pyek8tVWVudWh6eW1icmVVemtoZnEzSVFHbmpRcFVHcEdGeExWMXcxdDNWN3lWVTQ1aDlNeEMzVGx5eUsxUTkwMjRnbkFaVnR1RXVrNERJT3N5RXlDOFRteVZobUR6MlFPcEU4YUE4ZG82bVkzRdIBpAJBVV95cUxNdDlZYkdHd0JqbWcwbHJZRmVVZnRmR241bGJoVU9EYXZLeGI1b2VyS2tWcjdpN0QzT1RNSGxmMzR5c21xM3EwUUU4VEZOMkhISHBocGFDdUhOZHkzSGlPTWVOSUwtZUVNa1FHVUpJT19FX09DT0VwYnA1WEZZakRuMm05MlNFU2VyT2M0Y0Qyd2hmYnN4Y1V5VG11bWdGbWJjV1BkQ1ZnQ1ExTlRHNktFR3Ztc0w4ZXBKOGdwdWFDenVZZDNsZC1ZeUtYa3NUN3dvSXBzalZDamVJalBWdXZkT1FIbncwek53dEFqdmNfZ3pGZGNjdTg1cm1kTFhocmFlOTNZcUZfSVNraEZCTGw4Tm1tNXNRRmFHdHRRaDFlU3JSY0Z4?oc=5",
+  "summary": "Police search for man after alleged assault on 13-year-old e-bike rider News24",
+  "published": "2026-12-01T05:19:06+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "News24",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.news24.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Ocean Road cafe’s new owners reveal plans for wine bar",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSWNRWHYxbUR2MGF2RDFmLXc4OXkwcXllUDlNcEo4bVZseWVkZlQ4LVRyRnBxSFNXUE1TTEZmN0stMnVGWl9aVjRfUlZtWExxYWNpRlBSQVlMQXRJNGlWZjZTMlBOODVoMmNzOTF5enpZMlNFcHZ1alczM3lNTWJsREZPTzRET2VHNXRPekNxNG0tRWhFcU1yRWU4TlZ3RXFRQWxmYi14STM1dmY4U282UWQyb2pFbUQwbTR1dUtjRXJFa2hXOF9xM1pMeXBLaTIwYU1WSnluem9CRUd6dG1zZW9qYnM4ZzNxQjBxeURhXzM3dTdLc21SbEVB?oc=5",
+  "summary": "Ocean Road cafe’s new owners reveal plans for wine bar Geelong Advertiser",
+  "published": "2026-12-01T05:04:10+00:00",
+  "first_seen": "2026-12-01T09:15:39+00:00",
+  "source": "Geelong Advertiser",
+  "found_via": "Google News - Public space",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.geelongadvertiser.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Space"
+  ],
+  "tags": [
+   "Public Space"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "Wheelchair Rugby Rolls On",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCekNJNFh4c2F5dURudW5KdUVmZjNFbWpyUlBldHVmbFRQUjlwLXRya2Q2ZGd2SWhQcXRrNkRxVFlyWXZZWmY5dnVLeEk2LXYtNlR2TG1OMWJsYVRuYUpN?oc=5",
+  "summary": "Wheelchair Rugby Rolls On Bond University",
+  "published": "2026-12-01T05:02:55+00:00",
+  "first_seen": "2026-12-01T09:15:43+00:00",
+  "source": "Bond University",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://bond.edu.au",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility",
+   "Research"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Road safety course unveiled at Wondai school",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTy1uNzQ1ejhsVnJicVJPaUlyNW9NTTU4ZmduOEd5YkRHVEtZMXFRbkNvSWNfTkk1VXQ5SlQxOGpWRXo5Um5hUk4yeVhBaWxWaGtGV0xUd0xUaE5zRTVQanB2MHVNNkxKVUNUTk1UdGhTd3FHa0VRYmp2TW1KOTBTV1ZSZHlRdWtNSEdHTVp3TXJ1V3M?oc=5",
+  "summary": "Road safety course unveiled at Wondai school Burnett Today",
+  "published": "2026-12-01T05:00:29+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Burnett Today",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://burnetttoday.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Bass Coast council to review road safety plan",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFM3cXEwNlNhZUxlS0NiY0pSVmU5dGdBNVJyU1VxRkhZc3dHdjhVZHZXellMajJXYnBDY2FGWkJEaERrZ2lxQzdHYmZkOFdDT2RGc2ZkazdVU2FWdWlSY0llZDUxeEY5SWMyZ3ljNC1LeW1CWnFUWDVsMm50bXVaM1hGRTBuZEtFcXFB?oc=5",
+  "summary": "Bass Coast council to review road safety plan Inside Local Government",
+  "published": "2026-12-01T04:48:00+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Inside Local Government",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://insidelocalgovernment.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "‘Back in our police’: Sloane promises legal shield for cop pursuits",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUmUtdUx3VV94ZldPNUIwUVFPUVk5TW8ya0ZzRzZuenVqQ3lVN2JONG51SWV5Tks2M0M2TjczUC1SZEs1UEV1ak5qRXRkVXJHcmFoeG5uYlRtS3hTcTdod3NpblFQcTdIQmEwZ3NrTG92Y0llckU4OVpIQkRfc1NDM29QMHFOU091eWFERUE4MUt2MXBORWxjUnVqcWhsckQ0d3pVY05oOU4xMzFEQXE2ZDZQMVVsb096ckpCTldjb1dKYU1TaXZRcl9OSHpfWmY4aUxNMmF6eHBBVm1vOHM5eEhaNVpqd1ZrQXRSM1NZRDF2QTA?oc=5",
+  "summary": "‘Back in our police’: Sloane promises legal shield for cop pursuits The Daily Telegraph",
+  "published": "2026-12-01T04:38:13+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "The Daily Telegraph",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.dailytelegraph.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Micromobility"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "Will Bega Valley's celebrated housing rezoning actually build any homes?",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXllMmp4cmUzMmp5ZHljenVzWTBjdEkzemtKUENTdnRSS0hCQ0xJRHJGUGVzWlUyZVRyWFNtVDFPT1RxbVFDakx4R0ZDUU4xb0lQVktTZFR0bjRLLXNKczZScElKWVl1UEdFNnBjb2U2Mng3NHVxYzZaYkVVSW1XU2NUVEZ5VmJianljaXJYNUQ4WmVnXzJ5QWxqTU9seWNuS3c0QWl3?oc=5",
+  "summary": "Will Bega Valley's celebrated housing rezoning actually build any homes? www.edenmagnet.com.au",
+  "published": "2026-12-01T04:29:18+00:00",
+  "first_seen": "2026-12-01T09:15:41+00:00",
+  "source": "www.edenmagnet.com.au",
+  "found_via": "Google News - Zoning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.edenmagnet.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Zoning"
+  ],
+  "tags": [
+   "Zoning"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Mega Christmas decorations return on High Street Berwick",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2d3WVZQTzlXVFUxR1dGSGRTbFNfMjV0aWF2T0NmVUhRUlNyMFFCbTBnZEI2Mkx0LVBZcHdUekNPWGotODVxZS1qV1pWUkpIRHRlNlJPQXBDNDlQVXJqTjBsWks2eTg0MVpjb1JMRVpTUUtPZEFIMmhyVzdVY2tuWEF2Snpud0xGUEFCS3VYVWoxXzNSdUpXOXVoSEtkdnJtZ2dfeFk5VHRDVzBZY1lEYnRxOGg?oc=5",
+  "summary": "Mega Christmas decorations return on High Street Berwick Berwick Star News",
+  "published": "2026-12-01T04:27:17+00:00",
+  "first_seen": "2026-12-01T09:15:39+00:00",
+  "source": "Berwick Star News",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://berwicknews.starcommunity.com.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "High Streets"
+  ],
+  "regions": []
+ },
+ {
+  "title": "E-bikes seized",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01RXVfbTBmeXJRQnNINjBPajlRWTc4V3BFS2ppVlZJZko5Q2ZNN1RhRWZZNUI3ZGdGcjR6X1JZR3hPOWhwUVRmUWdLYjd6TFIwVlZWdVRhMHQzRDdNOVNpenpHV1lGb21U?oc=5",
+  "summary": "E-bikes seized Noosa Today",
+  "published": "2026-12-01T03:20:02+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "Noosa Today",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://noosatoday.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Animal welfare group demands 80km/h speed limit for livestock trucks",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNGtVcXk2NXRJVE9fU0lmVzVrU2pYd3ZhVnFSNnRYcnJPTWl6YXNZQWswRXJ3TTBkUUlOQU9pc3l2MWliQkMySEdhUlVFSWQ5NjBkdk1yaDJUWU45a25DTms1amc4Tlc1WXR2SnhYTFF0R2laQUNSaXFLc3hFcFd2cEZVd0t4aTNXcUxJdHdVMjZzVGxacG9LQXowcmJPZlZFd3dXdGdJRXdiNEpTOFpwRmk1NmUtXzV3bGJXY2NiaDM5VjBtRWVjakVPZjF1U3NoNkhjWWNiblRiT29WaHAzaWxwUVY2UTJ3aUZTMWFOWEZtOVRhMXIxb0g1Rnd4cjNraWZkMg?oc=5",
+  "summary": "Animal welfare group demands 80km/h speed limit for livestock trucks The Weekly Times",
+  "published": "2026-12-01T03:18:50+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "The Weekly Times",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.weeklytimesnow.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Police hunt cyclist accused of pushing boy off e-bike in Sippy Downs",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaVdPY0hrWjhDUm5NT2Yyb1NXeUFIU3R2RktIOUdUNE5ubFZQWFl5N0J6UUdWeEtlUzJTRGJ0NDFQeFZ0Z3RtVElSSVhvLXZlWE1sVTB1WWhSTTF6VWxMSXJBWjZrbEd4cnNOVGRnLW9WOWMxeVpvTzRaazlpQVVVUHR3VnR1MkVtVVJ0bGFoMWZWRnFFWHhxaWt6TEtQVjQwQUFKSTlFQV9oaFN0LXllN1hORGlETENydzlEZ0ZEckxNZEVITlU5S2U0bjRiczBYYlN6V293bUIwdXVUNHJBOWQxeWFweTJ1U3RiaGF2ZjdIazFL?oc=5",
+  "summary": "Police hunt cyclist accused of pushing boy off e-bike in Sippy Downs The Courier Mail",
+  "published": "2026-12-01T02:04:00+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "The Courier Mail",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.couriermail.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "An expedition on magnificent Monaro gravel",
+  "link": "https://bicyclensw.org.au/an-expedition-on-magnificent-monaro-gravel/",
+  "summary": "Every now and again, Shoalhaven Bicycle User Group (SBUG) ventures well beyond its traditional riding territory to experience some of the most remote, scenic and rewarding gravel cycling available in New South Wales. This four-day Monaro adventure in October 2026 was one such adventure. The 312 km…",
+  "published": "2026-12-01T01:49:36+00:00",
+  "first_seen": "2026-12-01T09:15:26+00:00",
+  "source": "Bicycle NSW",
+  "found_via": "Bicycle NSW",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "NSW",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "Have your say on Fortitude Valley’s Precinct Plan",
+  "link": "https://bq.org.au/news/have-your-say-on-fortitude-valleys-precinct-plan/",
+  "summary": "Brisbane City Council has released its draft Fortitude Valley Sustainable Growth Precinct Plan, outlining a vision for one of Brisbane’s most important inner-city precincts. Once adopted, the Precinct Plan will be embedded into the Council’s Brisbane City Plan, the main regulation covering…",
+  "published": "2026-12-01T01:42:55+00:00",
+  "first_seen": "2026-12-01T09:15:31+00:00",
+  "source": "Bicycle Queensland",
+  "found_via": "Bicycle Queensland",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "QLD",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "New Hobart council scraps Airbnb ban and bike lane trial",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVNQV01vUUQ1a253N0UySm1ZcWoyb204aHBfSmR3UzdRUnh4aW9SYlhfQXk5SF9KcTdRaVlfZXpGWnFjRjN3SjV2Nks3aWh4XzloUGRXeWpoa1hWWGd4ak82dWNiUTg1M1F2elBUZXNFbjg2TkNid25xZjllUTU1M2JSTnhoNmc5UTdFamUwZkRiN2FjaGRsaHlR?oc=5",
+  "summary": "New Hobart council scraps Airbnb ban and bike lane trial Inside Local Government",
+  "published": "2026-12-01T01:41:16+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "Inside Local Government",
+  "found_via": "Google News - Cycling",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://insidelocalgovernment.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Cycling"
+  ],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "TAS"
+  ]
+ },
+ {
+  "title": "‘Cannot afford to be complacent’: Qld Police seize 66 non-compliant e-bikes",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTXRYSnRJdGJZenJVS2JRSFBCcVF4NmJYXzY5dVg2Q2RPNTl0QW5SdFJYaVd5WnhoODVyYWZhSXVqRjFaVUxVY3ROMnZrUjVJUmlnWFB0SlUzc25ib2Ixc2Z2bFFfUTdXcDZUaXVldlZUOEY3NTR0UkdfanNvdHI1YWlfbmE2ZDhIS0JXRS1EajJMejRHbWpENngxUjd1WmFnWkgwd1l1YUx5TXJvVWNBMmdxVEtZdWVJOHhoRHR2dGRPdDVGZ1hzVk9BekRfT21iaWF4WUdNOEtVYUQ1Y3ZCa1BUdHN5aXhfZG05eXF0Z3BNamxjWl90aXhKVFlhVFE4ZVl3SDZlZHgzanRiVHZBalJuaXhFWTBadkHSAZ8CQVVfeXFMTTNuYTJLOVRKWlo5ZGl0c3JQcVhiaVdwWFdnRjFNZmtxTFpBOVpvOXo5ZDU0RmJ1Y013MDZYX0FUNURMdmhVVWhvMm03NGZBWmxvcWlxLTI4R3Rpd04ydFBzeXJwSDRDWmM1c0JqSC1laXU3SWJ6elR2c09uYkxwb3VmLUpiVndPcjRBa0Y4ZHROcVg5MHFmYTJ2bS1TSjdma3BRbVIxTXFaR0E5ekNHM0JndjRtN0ozUHRuUmlLUWZBazVTNkx5WTBZaXNlaHRzZGJkQnRSUFZkWUdnMldNcE1SVDc4R0p0dkoxZHgxN1luWUxoWmhiQXpmN3dMMDdBMUJpWjZlNHBMeDlnN25hUVVydGRQUldCMU5BemFRY2c?oc=5",
+  "summary": "‘Cannot afford to be complacent’: Qld Police seize 66 non-compliant e-bikes News24",
+  "published": "2026-12-01T01:22:22+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "News24",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.news24.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "Hobart's new council abandons Airbnb ban, scraps bike lanes",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0RLblYzWjk4TklwWmZXWEdVeXZzZ3hMSG03c3BOWHd1aldMckg1VXhCc3dvRFJIcHlEQkJHLTVvck00ZFVjMVlPaGtTZHVZblBkbXgzSFo1NVFqQVRKU1JOVElCRVU5R1lsZ25uRXk1TExkdXlzVHlPNFNTWmtqa1dLVWstN0ZsbUxUckhhcjVfenMtNGFxNE9xdmQ5ckdYRFZz?oc=5",
+  "summary": "Hobart's new council abandons Airbnb ban, scraps bike lanes ABC News & Headlines – Australian Broadcasting Corporation",
+  "published": "2026-12-01T00:04:18+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+  "found_via": "Google News - Cycling",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.abc.net.au",
+  "google_news": true,
+  "search_tags": [
+   "Cycling"
+  ],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "TAS"
+  ]
+ },
+ {
+  "title": "Anthropic boss imposes AI ‘speed limit’ amid fears tech is ‘accelerating out of control’",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2JsMUZCQkxtTmtUaXhBZFk2SVhzeTA1RlliUGgtSHl6YkZndVNKcUFDMDdySWx3MjlZWVVWLVpVQVpReHJUNHJDWjBPTEh2blBGX0l6R2MzMHJJcGNHc0M4Rk1HY0lUVGY5eE8ydUxtbGtPcmhaRjBtMTR5VUxNckVKcTJsb3FmOTN4WUxENll0N1JQRVE3YQ?oc=5",
+  "summary": "Anthropic boss imposes AI ‘speed limit’ amid fears tech is ‘accelerating out of control’ Nine.com.au",
+  "published": "2026-11-30T23:31:55+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Nine.com.au",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.nine.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Manhunt continues as elderly priest recovers from surgery after brutal attack by e-bike rider",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnpYUFhRRTM4THlVT2JJVm4yZE1TNFAtVUpYRm1XbGhZNVh3cHhMcmlJd09kVGdTbF9UdlFRQm15ZTBvWlhocExyV2M4N0hHek9QLWxiM08yWDlxOGhXX3VlVUlFNl80RTFicWhOVEhUR2UyN0pDMXlGelFyNWticmR4MVFpTldfNjF1SkVFTGEyVFZnZzNQdndQcVlsb0htYjdwcjNLbkdGUDVxRGFtMzBIR2I5NmJ6b05qaksyMU5ubGNBLVpwZFhXRWdhUdIB0wFBVV95cUxNSFhsckRqVE9BcGlQZEE1WW1DN3Qyb01qaGl5ZjJtcGhYR016SV8xUGRpZFBwX2RVc1hkdUVvRGc5TzBKSTJsSVdoQ0EtR3dDd2t2YUVJMkRCWmU4VFVYRHlNYXVSYWhjel9YU0s2cW9FOVZtRGtBd2RRbFVJNmFDd3BuUjEzcHpzNVhNMDdadElzSUlPS3pCYlRFTldobjgwMDdXbkFEdXFnT0Jic2dEeWV1ZGpyTTFEeUNpOTNGOUF4Rm9lOFVPdVg1RHFjbVlRZFpN?oc=5",
+  "summary": "Manhunt continues as elderly priest recovers from surgery after brutal attack by e-bike rider 7NEWS",
+  "published": "2026-11-30T22:56:00+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "7NEWS",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://7news.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "$700M bypass opens to traffic",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LTVpzRkJlUzNVaWpMUFhaV1VjMDZPcVRScWdJX2NlR3kzVG1WNEN3QmpCLVZhQktWNVN4WEdXTWZTTkluS2x4OWp6QWg1Y2RWRDlCRnJaY0VEcVJXRDJqTURpa01uTVU2dmhicndJa2lFZmhSOFE?oc=5",
+  "summary": "$700M bypass opens to traffic Infrastructure Magazine",
+  "published": "2026-11-30T22:33:13+00:00",
+  "first_seen": "2026-12-01T09:15:39+00:00",
+  "source": "Infrastructure Magazine",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://infrastructuremagazine.com.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "High Streets"
+  ],
+  "regions": []
+ },
+ {
+  "title": "M80 Ring Road urban design plan approved",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWwyTnBjT1VLNEJqUDNUZkVJRjZiMzhuc2phb2tVVlF4WHBsbHhrNGoxYXY0REM1MjROcnhHQ0FQellfd0pSOU5oSUtzTHcwTk9KOU5oYjJxQWpLQnRxa3NLZU15OEphUWxkUlZ6ak91aWtPaHhMQ2lEWHR6R3dPVzZCN0FyQQ?oc=5",
+  "summary": "M80 Ring Road urban design plan approved Infrastructure Magazine",
+  "published": "2026-11-30T22:28:12+00:00",
+  "first_seen": "2026-12-01T09:15:46+00:00",
+  "source": "Infrastructure Magazine",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://infrastructuremagazine.com.au",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": []
+ },
+ {
+  "title": "Environmental benefits of biochar waste in pavement design",
+  "link": "https://imoveaustralia.com/project/project-outcomes/environmental-benefits-of-biochar-waste-in-pavement-design/",
+  "summary": "An overview of the completed project “Use of biochar waste in carbon capture and reduced emissions\", plus a downloadable copy of the project's final report. The post Environmental benefits of biochar waste in pavement design appeared first on iMOVE Australia Cooperative Research Centre | Transport…",
+  "published": "2026-11-30T22:15:21+00:00",
+  "first_seen": "2026-12-01T09:15:34+00:00",
+  "source": "iMOVE",
+  "found_via": "iMOVE",
+  "source_type": "Research",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Research"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Highway speed limit reduction near roadhouse exit",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXNnZ1N6ZEdMX00yaFBFWjNzSDU4WDJuRjFvTDJBMU9SU1VlcC1fVm1GWTNURUVJa1lkWEZSNlA4bVdGU3B2cGZhLW9oQUw5aWZud1FBLURXam50Unk2bDhrelloUS1hLUpRUlNfd0VWM2FfZTFIVjVOTXI0a0RHdC1RTV9RXzYyOHEzQg?oc=5",
+  "summary": "Highway speed limit reduction near roadhouse exit Big Rigs",
+  "published": "2026-11-30T21:34:52+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Big Rigs",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://bigrigs.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "‘Dinosaur way of thinking’: Greens slam Hobart City Council over bike lane, housing votes",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZFBaMUh4YlVaeWtKN2toc3REZkhNRllfbzZranhGU3BMR0o5V0dEQXNfRVRqcVhqRzBVemw5S25XTVNBQzVzeDhPMG5JR0Nvd2RNcHpTZklqaDJHUWZQbTdmMGhmTXFETWlZUkFqN0NyQVFDQXdfaDNRX0JwUU4yT21uQ1RSdGRPMHNyZ2I3THN4U1NvM0NvMXlvR3BkREdyeGVtZkFIMndsMXFWM21rcWFLXzE5YVdDeVhBRXlETEdYbExIVVRVM2g1UHR4VUpRSXAweURuOGswYVc0SzNNVQ?oc=5",
+  "summary": "‘Dinosaur way of thinking’: Greens slam Hobart City Council over bike lane, housing votes The Mercury",
+  "published": "2026-11-30T21:31:00+00:00",
+  "first_seen": "2026-12-01T09:15:35+00:00",
+  "source": "The Mercury",
+  "found_via": "Google News - Cycling",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.themercury.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Cycling"
+  ],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "TAS"
+  ]
+ },
+ {
+  "title": "Atherton trails ready to ride",
+  "link": "https://bq.org.au/news/atherton-trails-ready-to-ride/",
+  "summary": "More than 42 kilometres of mountain bike trails have been repaired and restored at Atherton Forest Mountain Bike Park, inland from Cairns, following $1.1 million in disaster recovery works jointly funded by the Australian and Queensland Governments. The trails suffered extensive damage when…",
+  "published": "2026-11-30T21:24:22+00:00",
+  "first_seen": "2026-12-01T09:15:31+00:00",
+  "source": "Bicycle Queensland",
+  "found_via": "Bicycle Queensland",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "QLD",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "King County Council Attempts to Fill Bus Service Gaps in NE Seattle, Bellevue",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1FIMldyZXlIWDFleEN1a21IVWJkNXVrV2trb0txN0w5VHV5WURzZFk0cnVYVnFUdmNqSXVoZFk0bFhvSkFFVVJTeWEtSzRKVnVEU0t5ZFNLTWRLZGszSUd3WW5YQjVQbF91ZzNrV2RBN3ZoR0FjeXRJVE1VNU11bWxqVC1SM2wtTWNNSVVvRlh6eXdmZlJ1SGJtQXVjaW5ZWWJtTjJ4bDk?oc=5",
+  "summary": "King County Council Attempts to Fill Bus Service Gaps in NE Seattle, Bellevue The Urbanist",
+  "published": "2026-11-30T20:00:45+00:00",
+  "first_seen": "2026-12-01T09:15:46+00:00",
+  "source": "The Urbanist",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theurbanist.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": [
+   "International"
+  ]
+ },
+ {
+  "title": "123 units proposed for Beerwah town centre",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yZ3d1dXBKcnZyazdacV9XYUcyWkV6dkdPU1l6SnZ3TFZOMjUwa1VlNEg0WlFDMmZPeEdiOV95UnFhcTdObHc5MmdYN0c5MG9lM0xwNWdpNzdacTFTQl9yaHlmSVRXQVU1bElZYWdGZXNXVEU?oc=5",
+  "summary": "123 units proposed for Beerwah town centre Glasshouse Country & Maleny News",
+  "published": "2026-11-30T20:00:00+00:00",
+  "first_seen": "2026-12-01T09:15:39+00:00",
+  "source": "Glasshouse Country & Maleny News",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://gcnews.com.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "High Streets"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Wheelchair user finds 'humiliating' parking sticker on her car",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckpxMEFQbGFwbnZabHpldGQ4NGIyR3hPZU9kX1MxRnVPdHJTcHBkVlVpM19sUzhKTXU3WFQ2YWZiM1BLWTVsUlhWdERmVkdKNHg4N1VVX0xqZTZqSHZvMVlIWm04NlppMTYzWkNHVm16MmlPZl94N3pTUVBrb0JtUzVDcVRjY1lOY1lqbHFwQWNKTGkxUGtlRHducURYUFh6T0NHU1FzQmZKd2NPM2d3emtn?oc=5",
+  "summary": "Wheelchair user finds 'humiliating' parking sticker on her car ABC News & Headlines – Australian Broadcasting Corporation",
+  "published": "2026-11-30T19:15:54+00:00",
+  "first_seen": "2026-12-01T09:15:43+00:00",
+  "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.abc.net.au",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Parking",
+   "Accessibility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "After 49 years, wheelchair rugby has its first Women's World Championship",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTZFcUpPNzlmZFhKYVZhUDYwcEh5LWtqRHRnNXh2Vy1pbzdqNkRBR3V2OWltOUo2V2FfUTlyWnhodkx1c1hlVndDRWtfZUdxOUY4azBQb19QYWt3ZjBodkhXc2M2THlJLXF4RkNzWmdRVElCTXRGa1FxaXV6ZktFMlRhaHF0ZFhoWERyNXN5NGNVczZBa01OVXltZnNuUDBJd2F2blp6TXBYU1VwYjJzUQ?oc=5",
+  "summary": "After 49 years, wheelchair rugby has its first Women's World Championship ABC News & Headlines – Australian Broadcasting Corporation",
+  "published": "2026-11-30T18:57:38+00:00",
+  "first_seen": "2026-12-01T09:15:43+00:00",
+  "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.abc.net.au",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Office planning has a bearing on light rail’s future",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE5JMmNTcUtnWEoxVExySzI4S1RHTzVJaWlOQ2pveE9qZFJySjZpaFRnYjd4NjFuXzZSM29uUnpxNFZUSkJ1LUJQNDM4UWhlZ0p3UkJqeTZrdFFqcGlxR0c5czFjVUVDXzFfSmcwOGR5RjdSeS1SMmdoYzJoSEpTQmFLdWN3dExXRkZoZg?oc=5",
+  "summary": "Office planning has a bearing on light rail’s future Queanbeyan CityNews",
+  "published": "2026-11-30T18:09:43+00:00",
+  "first_seen": "2026-12-01T09:15:36+00:00",
+  "source": "Queanbeyan CityNews",
+  "found_via": "Google News - Public transport",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://citynewsqbn.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Boneham development application lodged",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56bXBqczRLMjR0UFlUeVBNSEdCYzA1c2VFN1Q1YjcxbWppUzlkQVRzUzU5THgyMl9QajBZNHlPdnprY2RrbVVOTk9CY253ckdwX25ETkNwSDRKUkFIUE8xelMzOVFkVXNyQzNvZXk1NA?oc=5",
+  "summary": "Boneham development application lodged The SE Voice",
+  "published": "2026-11-30T15:16:00+00:00",
+  "first_seen": "2026-12-01T09:15:41+00:00",
+  "source": "The SE Voice",
+  "found_via": "Google News - Planning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://sevoice.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Planning"
+  ],
+  "tags": [
+   "Planning"
+  ],
+  "regions": []
+ },
+ {
+  "title": "The pet I’ll never forget: Gelato, the kitten with a wheelchair",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3czRVRpX0VyVzhvMzJYcFYtY0tzRUsxdmQ1VFYwa1BPNXgzamVmUUc3TnpoeWdtNVlUeU9RVGpLMUlpQ09rVXhORDYybXdESjNILU9DYkhlRjRRWG9aRktieVJtSWpfR21zak4wRDVRQ3dLYjBRSkg3cFgxR1dGbjdrczJrSVhSS2xPZTNsM2NSUWQzOXNFS0hndkg3OVNLNVZ4RTNjMWxFV2tYbGpnWnhJSQ?oc=5",
+  "summary": "The pet I’ll never forget: Gelato, the kitten with a wheelchair The Guardian",
+  "published": "2026-11-30T12:35:00+00:00",
+  "first_seen": "2026-12-01T09:15:43+00:00",
+  "source": "The Guardian",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theguardian.com",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Experts slam $1m Fringe spend as WA road toll hits record",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONDB4S1d5RzhRT1I0NnFieUZadUZzWkF1RkNvZVJ6MVYxN3pNSlJCc3JEbENpcTVBenNSOFBkNnp1R1JYblJUQmFVVWJCdHR0VE5DcURWOFRJc1IxYXIyc3M4TV9pOTZSSjhBRDVYZjZqbXJMTVRWZFBkampyb3NQMl9IRXVaMlVYdDZZVlQyOEdkWmVyemIyWVkxR1BHZHU1VklTZ2JwSndiZkszTUN5c2F3Z3ZEc2tlaGstTVlJU1BOLVVsMzhjSkg4SFlzdy0xMndZa09DY3M4N2Zid3N2LTYyYTR5UQ?oc=5",
+  "summary": "Experts slam $1m Fringe spend as WA road toll hits record The West Australian",
+  "published": "2026-11-30T11:29:00+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "The West Australian",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://thewest.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": [
+   "WA"
+  ]
+ },
+ {
+  "title": "Sunday Video: Tale of Two Train Lines: Seattle's Commuter Rail Crisis",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaW9TX0dvSmpBb2o2dE5wb20zaEFjMHlIMDVIZjJiOEpkYWstanljTWVfbmdSWEtfbEpLR3FZNzJUSmRTM3BvNnRoR2NkNVIxb056S2YyblBITER4VzhGTE0yalUxV3RwSGFKMHdmaWU4a1hlemVncXJJTmZaT09tSnpwVkhLN2p5TVoxZS1IVmt1T0FjLWFHUmtzRQ?oc=5",
+  "summary": "Sunday Video: Tale of Two Train Lines: Seattle's Commuter Rail Crisis The Urbanist",
+  "published": "2026-11-30T09:34:34+00:00",
+  "first_seen": "2026-12-01T09:15:46+00:00",
+  "source": "The Urbanist",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theurbanist.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
+ },
+ {
   "title": "Wheelchair Football: Grand Final",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMVhUdWZDS1FIZmRqdlk0UXR1Y3MxT25Pb29KQWkyUTRKbDVNNy1uZDJrTkRsclRUb3MzMllBRlBKSTMxb3N5anc1QThSNXFPQWpoczFla2dyRkhOdHpja1FXS2RieGRrQlJTZjY3bFVHYU5IUHEwYXBKbGRaWXRwMGhyNHBFaWs2eHdISVg1RVVFc1VGemhEWGxJUXpqYm8wd29tdU9iX2hGUUNTWlkzcEhmRHd3NVZsYV9DbzNzMktjM2NfM3k3ZW5aWG5iVTdsV1ZHLVBORQ?oc=5",
   "summary": "Wheelchair Football: Grand Final westcoasteagles.com.au",
@@ -270,6 +1063,25 @@
   ]
  },
  {
+  "title": "The growing Sydney precinct putting liveability first – and the new release helping buyers get in",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHR5WEUta3Z2QXQyaHFDWmsyc3F5aElieUxOanRBbGRCbDFsWmRqU0Q3RTV2emQ2eG5lSFdXc1BOcTRaQVdtVEVFejduZU1GNktSMFV2eFpYRFBxdDh4LUczRGdBdUZ0ZUw0TmxqYTVrZVJRQzlLNmo5RE1KcG1pQmlqNGg5OTBzaVdxWllPUEtJU2pMYXA5dDlMSHZVX2JKWFNIQW5YemRVTHhENjlKSmdSaFRxYmszR2VUdHpZVDVUak1pRFFhcGh6QQ?oc=5",
+  "summary": "The growing Sydney precinct putting liveability first – and the new release helping buyers get in Real Estate",
+  "published": "2026-11-30T02:01:47+00:00",
+  "first_seen": "2026-12-01T09:15:46+00:00",
+  "source": "Real Estate",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.realestate.com.au",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
   "title": "WA Housing Pattern Book: Architects Invited to Design",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWdQb3o3c0NERE5PNG9rdmIzc3ZjTWtYVW4xVGQyblFUNjhGQVl1ZzJGOWlxUS1oTHBmaE1nSVBPYUtGcDZnUnJ1UTY0cGZTdEtzN1JRcUxvNVhLa2ZwTW9kRWNCTkV1X18tVFVHWlcxMEVPSmIzRWgyNFJpMl9Fa2FyU3E4QTBKOVQxdjFVa0E1djNlS3loOC01TV94VHpXVjJxbEZDUTRaUFA0WGc?oc=5",
   "summary": "WA Housing Pattern Book: Architects Invited to Design The Good Builder",
@@ -529,6 +1341,30 @@
    "High Streets"
   ],
   "regions": []
+ },
+ {
+  "title": "A new supermarket and 84 apartments could be coming to The Parade",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGprT28ySmREM3pfcHRNQTdaNzZYX2p2Zk1BYWE5cW1fV3pRU0tYRTFjeG9zUzRoVUZBUlBRbTN1SF8tamZYb3pjVHFTWkRaM2FvMVJrOGw5dTVTSmFncU04bHFsMHZlRXUyQjFKUE04bUt6eVpQazZwQS1yb05NcV9FOHFVcE5hR0pRLUtjX1FndWk2WU13TGVB?oc=5",
+  "summary": "A new supermarket and 84 apartments could be coming to The Parade Glam Adelaide",
+  "published": "2026-11-29T22:48:28+00:00",
+  "first_seen": "2026-12-01T09:15:41+00:00",
+  "source": "Glam Adelaide",
+  "found_via": "Google News - Zoning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://glamadelaide.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Zoning"
+  ],
+  "tags": [
+   "Housing",
+   "Zoning"
+  ],
+  "regions": [
+   "SA"
+  ]
  },
  {
   "title": "PTUA welcomes change of government in Victoria",
@@ -933,6 +1769,28 @@
   ]
  },
  {
+  "title": "The power of cargo bikes to transform trips",
+  "link": "https://bicyclensw.org.au/the-power-of-cargo-bikes-to-transform-trips/",
+  "summary": "... particularly in the outer suburbs Bicycle NSW Member and Penrith resident Sean Reynolds has recently taken out a Lug+Carrie subscription for a Riese & Müller Carrie e-cargo bike. Over the last few weeks, he has been busy exploring the paths of Western Sydney with his youngest kids. And falling…",
+  "published": "2026-11-28T02:45:41+00:00",
+  "first_seen": "2026-12-01T09:15:26+00:00",
+  "source": "Bicycle NSW",
+  "found_via": "Bicycle NSW",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "NSW",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling",
+   "Urban Growth"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
   "title": "From parking spot to hair salon: Inside the quiet transformation of suburban garages",
   "link": "https://www.watoday.com.au/national/victoria/from-parking-spot-to-hair-salon-inside-the-quiet-transformation-of-suburban-garages-20261128-p61ho6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
   "summary": "Melbourne residents are converting their garages into businesses amid housing pressure and shrinking block sizes.",
@@ -1204,6 +2062,27 @@
   "regions": []
  },
  {
+  "title": "Campaigns",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsQ2oxRXc3dzE3WlIxbGdXY01uc2hXZGZMMmdqNy1wY2hFel9xTjhxSXNDTUp1VktnQjJ0Sms0d2dfU0NXa3FMZlQ5N2RNdDdwU3EwMFJrdlVQRngtdGM5SHJLbG5VZTlKamVmVUxkWmhPWTlVMmc?oc=5",
+  "summary": "Campaigns Western Australian Government",
+  "published": "2026-11-27T07:45:12+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Western Australian Government",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.wa.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
   "title": "Submission | E-bike Safety Consultation Paper",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZM252dXlTeWFxSHRjMDg3UHc3MUs1VVkzdnROX3U0OUFiVEdlcHN6R1IzN19EVVdUbWNYbVNnTF9mMzItUExmUjVuTTJYY1Q4dm41RmF6TElHVFl3VGktMW5aNjlJWGNEa28wWmdjbERSUQ?oc=5",
   "summary": "Submission | E-bike Safety Consultation Paper ALGA",
@@ -1382,6 +2261,27 @@
   ],
   "regions": [
    "ACT"
+  ]
+ },
+ {
+  "title": "Go4Bathurst: A cycling classic returns in April 2027",
+  "link": "https://bicyclensw.org.au/go4bathurst-a-cycling-classic-returns-in-april-2027/",
+  "summary": "An exciting event is coming to NSW next year! Go4Bathurst reinvents the much-loved Blayney to Bathurst. There will be criteriums, three Gran Fondos, and men’s and women’s road races – all with a generous side helping of sociable activities in the Bathurst Cycling Festival event village. On…",
+  "published": "2026-11-27T01:19:35+00:00",
+  "first_seen": "2026-12-01T09:15:26+00:00",
+  "source": "Bicycle NSW",
+  "found_via": "Bicycle NSW",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "NSW",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "NSW"
   ]
  },
  {
@@ -2664,6 +3564,27 @@
   ]
  },
  {
+  "title": "Not worth the (beep) risk",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkxzRTVkUXhhalpDaC13dXp3VC05T1J4NldrUnlpQXJBU2ZjekZ4RkJMNXdKTk1uMng0RDNlTkJFQXN4QVhzd2ZoYmRsN0tpa2dLdTVubjdlSG5WTlIxUFVsdzd0c2lULThpbzFTRm16WG9WUF9UMlVLdGtIMmlQYWdWczVMMV8y?oc=5",
+  "summary": "Not worth the (beep) risk Western Australian Government",
+  "published": "2026-11-25T07:36:04+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "Western Australian Government",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.wa.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
   "title": "‘Stunned’: Dad’s warning after cult device reduces home to ashes",
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaHRIc2V0bi1mT0YxYlQ4a25FYnRVdkx0OVlydGNnb0VhQWZJQVB4MjVIQlBGSmhJNG9GUU1NYy1Uc2Q0Rko5d3VLNkZ4UTRmYzhwSThUa2hvUUxvRjBBV1NfcFZlak1ieUJYempqVGhvVjkxWkF5a25tdk9aMndJeWtURS1ubWptSXB0eFduSXF2dTd1M0UyWlZTeDVYVXVMbFgxUk1CamxjdUdBamZPZEYzU0dZbnpVaU5ONEJKQnRNb2R1VDNCaklMQXRzYUNBV19zTWlPTDM1d3hTMkRYS2Iwc1ExRTFPT0dJWkU1RG16YmpGMlpXdi12Tlg4elM4UGFxNDlmTXBNUQ?oc=5",
   "summary": "‘Stunned’: Dad’s warning after cult device reduces home to ashes Adelaide Now",
@@ -3218,6 +4139,27 @@
   ],
   "tags": [
    "Research"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Yellow ribbon week",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43VjVRNGVTVU5XUzNkY2NoelI3Mk1QMmNJdk9GMGltYVVTSlJWLTc5TlFzLU5peUdyX3gtbFN6cUNDZnVpVmFUMXVQUU1RYXpvYTJsdGdqRFlDRHNndDlUcFpVaGc0SjM4Y0VmelFxRjYzOTQ4azVWTzU4cw?oc=5",
+  "summary": "Yellow ribbon week My NRMA",
+  "published": "2026-11-24T11:24:03+00:00",
+  "first_seen": "2026-12-01T09:15:37+00:00",
+  "source": "My NRMA",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.mynrma.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
   ],
   "regions": []
  },
@@ -12888,6 +13830,25 @@
   "filter": false,
   "fixed_region": null,
   "publisher_site": "https://www.theurbanist.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
+ },
+ {
+  "title": "New Grocery Co-Ops Can Take Over a Decade To Stabilize. Can Detroit’s Push Through?",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaENMOTVRMm1PdTM2S0loeTFLdEhDZm1CRlp2cjU4ZEdITFZSZ0VocEJUeFhJMXRoMDhEYmlKbzhYVlQ4RXMydV9YSnJQX3MtbzY5UmxGRm5BMlgxVlRhd0w2cnBxWTBETFc2QW9OYjNFU3llSmFUY053VXlQT0RQRnN2N2hjZGp4czB3RFZocmswNHgwdXd4X1ZfWHkwQQ?oc=5",
+  "summary": "New Grocery Co-Ops Can Take Over a Decade To Stabilize. Can Detroit’s Push Through? Next City",
+  "published": "2026-11-09T08:00:00+00:00",
+  "first_seen": "2026-12-01T09:15:46+00:00",
+  "source": "Next City",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://nextcity.org",
   "google_news": true,
   "search_tags": [],
   "tags": [],
