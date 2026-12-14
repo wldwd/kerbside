@@ -1,5 +1,600 @@
 [
  {
+  "title": "Warnings over deadly intersection went unacted on for more than a year",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWC0zZWNyNmw4TnpUaWpKbzY4bnJXMVZNY2YzQTZHMHJpSzBwX2tYSko5cy1ka1dXRlJRbm01RGpTRmxNRDdHeThkVUFDbGxPNGZJeG9MNk0tckluNDM2ZEJaM3prUXlZRlM0SzJGd3VoWjlBdVpxakZwSS0tVWVfeXhma2QxU2xFNGRTWGtRTE9kZ2ZMSGUtenVoZTh5ZkhPY3dvWGVnbDNKTnpZRGpIUGxrRl8ycjR5aGdQZ0swRmE1VThRNE1sYzZYZm5JN2RK?oc=5",
+  "summary": "Warnings over deadly intersection went unacted on for more than a year The Age",
+  "published": "2026-12-14T08:45:22+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "The Age",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theage.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "Gosford station: Last stop for train station café as mother and daughter told to close",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNam5pbmFkNWtRazlWR1F6UnhCY2xWRmdZNlJDTzRlYVhZemh4bms4aHJZejZTSVNFdGhOazlvRi1mOE91RmFpWjhPVUxXYVgzTkJCRXpaMjMxYXZ1YTA4aE45bjRYQjA1Tjc2Znl5UFA1VFQ2RlVvUlo1TzFGVlRaN3B3SkF4dVpRUFlobll3WTQxaEY1TWUtUlhzajZnd1BWd2YzVTVTM3FfNHJGZVoxZllZQ3l0dWtwc3JYdjUxRldobWZ6czFMcVItZjAyb0JpTWpMUDVIRlBQb3M4NEcwckR6TlV5V0JwZ2ZZS3lhQnExdGpBTGc?oc=5",
+  "summary": "Gosford station: Last stop for train station café as mother and daughter told to close Nine.com.au",
+  "published": "2026-12-14T08:15:11+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "Nine.com.au",
+  "found_via": "Google News - Public transport",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.nine.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Parents of overseas worker killed in crash regret letting her come to Australia",
+  "link": "https://www.abc.net.au/news/2026-12-14/strathmerton-crash-inquest-held-victoria-coroners-court/107497158",
+  "summary": "The Coroners Court of Victoria hears emotional statements from the families of overseas workers killed in a crash in Victoria, while also looking into road safety at the intersection near Strathmerton.",
+  "published": "2026-12-14T08:10:38+00:00",
+  "first_seen": "2026-12-14T08:53:29+00:00",
+  "source": "ABC News VIC",
+  "found_via": "ABC News VIC",
+  "source_type": "News",
+  "filter": true,
+  "fixed_region": "VIC",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "Truckies and cyclists join forces in Christmas road safety plea",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0Y0a1Y0Vi1hMWVQdlp1VGUteXkzQ0NlY19wcFE5bnQzTVNmMktjd3pSZVRJU1REQ0g5RVdDbDNZX01wRjhIaXFaMW9KaHlQbDk2VldLYl8wLVRfeHJIVUFOQzFpR0x4MmhWQjdoUTlLQWxOZTBISDkzc28wZmlUV3dVaGpNRHRlWmdsTk5iTnd1a0RpclJYdllGamRSeHc?oc=5",
+  "summary": "Truckies and cyclists join forces in Christmas road safety plea Big Rigs",
+  "published": "2026-12-14T06:28:00+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "Big Rigs",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://bigrigs.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Cycling",
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "New Wyong car park opens ahead of major construction in the town centre",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yelFhTW9NSEt4dGNXLWV5VGFNR1FlbDlLMk1pQ2stbmJtUnVMcTFpWm55aTFLRW90dGpKSG1kbW1PdDlJekNnZGxCc3BvOWJnZVlhdDM3UjUtS05ybGZBYzZIcVJBeGpuR0laZVJ4ZHNKWXAtOXQ0?oc=5",
+  "summary": "New Wyong car park opens ahead of major construction in the town centre NSW Government",
+  "published": "2026-12-14T06:11:15+00:00",
+  "first_seen": "2026-12-14T08:53:46+00:00",
+  "source": "NSW Government",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.nsw.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "Parking",
+   "High Streets"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "Relief promised: parents' school run safety nightmare could soon be over",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWV9zX2RHNG9uUzQzVDlUWm1aVzgyQ1FJTUVsRlUxdHdyVUJwODBnYms4SGZ5OXQyMmRrX1JRV0IweVk1M1AtZE5heUVWZlc5QzVoNmtkRzBCYXFFWllHWGo2bUJhMjFDRHljS2R3dFpYd0syZ29iVlZodmRiQ2RsSDRQWWJUSW9VZzRBT2htVFlVM3hneE5JSkNTcC1jSWhXcWh4STFDUHRMQ2N6MTdyeg?oc=5",
+  "summary": "Relief promised: parents' school run safety nightmare could soon be over Lithgow Mercury",
+  "published": "2026-12-14T05:11:33+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "Lithgow Mercury",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.lithgowmercury.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "BQ celebrates 2026",
+  "link": "https://bq.org.au/news/bq-celebrates-2026/",
+  "summary": "Bicycle Queensland brought together advocacy partners, policy makers and members of the cycling community on Thursday, December 3, to celebrate the achievements of 2026 and recognise some of the people working to make Queensland a better place to ride a bike. Held in the Brisbane Room at Brisbane…",
+  "published": "2026-12-14T04:37:29+00:00",
+  "first_seen": "2026-12-14T08:53:38+00:00",
+  "source": "Bicycle Queensland",
+  "found_via": "Bicycle Queensland",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": "QLD",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling",
+   "Policy"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "Bicycle Network Community Advocacy Awards 2026",
+  "link": "https://bicyclenetwork.com.au/newsroom/2026/12/14/bicycle-network-community-advocacy-awards-2026/",
+  "summary": "In the wake of the state election and after the months-long Gimme 5! campaign, volunteers travelled from across Victoria to celebrate their efforts, reflect on the campaign and enjoy some well-earned downtime. The post Bicycle Network Community Advocacy Awards 2026 appeared first on Bicycle Network…",
+  "published": "2026-12-14T03:09:38+00:00",
+  "first_seen": "2026-12-14T08:53:35+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Bicycle Network",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "Coffs Harbour seeks $5m to start West Coffs shared path",
+  "link": "https://bicyclenetwork.com.au/newsroom/2026/12/14/coffs-harbour-seeks-5m-to-start-west-coffs-shared-path/",
+  "summary": "The council approved the bid at its 26 November meeting, applying to Transport for NSW’s Get NSW Active program. If successful, the city could receive up to $5 million for Stage 1, plus $900,000 in developer contributions over three years. The post Coffs Harbour seeks $5m to start West Coffs shared…",
+  "published": "2026-12-14T03:07:15+00:00",
+  "first_seen": "2026-12-14T08:53:35+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Bicycle Network",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [
+   "Cycling"
+  ],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "Northern Rivers Rail Trail missing link gets $6m design funding",
+  "link": "https://bicyclenetwork.com.au/newsroom/2026/12/14/northern-rivers-rail-trail-missing-link-gets-6m-design-funding/",
+  "summary": "The NSW Government has committed $6 million to designing the final 75 kilometres of the Northern Rivers Rail Trail, bringing the total length to 132 kilometres. The post Northern Rivers Rail Trail missing link gets $6m design funding appeared first on Bicycle Network .",
+  "published": "2026-12-14T03:04:03+00:00",
+  "first_seen": "2026-12-14T08:53:35+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Bicycle Network",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling",
+   "Funding"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "ACT: Garden City Cycleway moves to next stage in Canberra",
+  "link": "https://bicyclenetwork.com.au/newsroom/2026/12/14/act-garden-city-cycleway-moves-to-next-stage-in-canberra/",
+  "summary": "The ACT Government is advancing the next phase of Canberra’s Garden City Cycleway, aiming to enhance walking and cycling connections within the city’s inner north. The post ACT: Garden City Cycleway moves to next stage in Canberra appeared first on Bicycle Network .",
+  "published": "2026-12-14T03:01:21+00:00",
+  "first_seen": "2026-12-14T08:53:35+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Bicycle Network",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [
+   "Cycling"
+  ],
+  "tags": [
+   "Walking",
+   "Cycling"
+  ],
+  "regions": [
+   "ACT"
+  ]
+ },
+ {
+  "title": "Veloway now smooth all the way",
+  "link": "https://bicyclenetwork.com.au/newsroom/2026/12/14/veloway-now-smooth-all-the-way/",
+  "summary": "Transurban has finished modifying the rough expansion joints on the Veloway, making it smooth riding all the way from the city to Footscray. Coverings have been placed over the multiple abrupt joints after recent trials. The post Veloway now smooth all the way appeared first on Bicycle Network .",
+  "published": "2026-12-14T02:52:59+00:00",
+  "first_seen": "2026-12-14T08:53:35+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Bicycle Network",
+  "source_type": "Advocacy",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Cycling"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Traveller rest stop to boost tourism and improve road safety in Perth's hills",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmdDNjZOckNnUHhuV2ppYzcxejlrQ3BIOVdPUl93cW5uVi1DNTgzcm5kb0FCZzhRZnBrMFZYSUpLYjg4Z0V1SG5WMjFOa2hmeEE2SWRVRWdRSU9IaEdpMGxjWmNEcFZTNUR4UmdCUFU5azRBcjVTcUlrSGFlRGFCN1U0MmROUGI4Ry1EeG5YcXR3Q01mYk1pZ1ZBOUhnWkZCLTY2V0hQTGJ5NUUtcXpPeFMyQ3FuSkVw?oc=5",
+  "summary": "Traveller rest stop to boost tourism and improve road safety in Perth's hills Western Australian Government",
+  "published": "2026-12-14T02:34:34+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "Western Australian Government",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.wa.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": [
+   "WA"
+  ]
+ },
+ {
+  "title": "Hervey Bay: 15-year-old dies after e-bike crash following police pursuit",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWRLQ1Z5endLcXBYNmY0NXFOWm5VRElMSUpURnprMkVpTE5venQ4VHNhaWJEQ2l3QTZDbFB4dnNic3N5RDB2YmxyWExpTjZwbnhTUDlOTl9RRWlKRUtyOThlcDU3QTlZT1A2aERiOXFQRTk2Z0R2OTdFeEtiTWNpbUVKVE1VbjcweXFnWl9Zblc1Nk9nQkUyTWJ4bTZuZXdxR2YxUjBZaHB2VmhQRTFLc3ViSU9CYlpTN1NYcldoaVRUTlFGMXlGWXZpTEg?oc=5",
+  "summary": "Hervey Bay: 15-year-old dies after e-bike crash following police pursuit Bicycle Network",
+  "published": "2026-12-14T02:18:55+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "Bicycle Network",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://bicyclenetwork.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility",
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "NT government slashes minimum lot size to 450m²",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0tyOUlzMGN1MHdWa2J4Tl9MQU8tX1I0bTBTLUY0U2x3eTlKZzZORVpHUkF6LXU4a3ZraDM1bEFJdk5TenVzbEhfYnl3LUUwdnhHZHlXNm5hZ2F2V2RKRmRBQ0xzREZQSVdpSkU2MTNVaFI2X3NaMDlpLUVWU01SRUI5MzNvSW9KT0lCR05YV09KWV84WEhZY29uaHZ1Nzh2eWpFYm1FbGdzOFFDQi03Z2NKd1h3NE5kMUVfaTdPLVllS1hLNXlVMzZzcGlqYVVRaDBWUkR2SFRGYUdYQU1pM1VIc3YtX3pFd1BTS1FtaFV0TmlKYjNJ?oc=5",
+  "summary": "NT government slashes minimum lot size to 450m² NT News",
+  "published": "2026-12-14T01:27:00+00:00",
+  "first_seen": "2026-12-14T08:53:48+00:00",
+  "source": "NT News",
+  "found_via": "Google News - Planning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.ntnews.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Planning"
+  ],
+  "tags": [
+   "Planning"
+  ],
+  "regions": [
+   "NT"
+  ]
+ },
+ {
+  "title": "Parents urged to check e-bike rules before Christmas",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0dJSEpEbExSak5MNk0wYV9hZzBpT1FDZkY2LUhjeDdxRFJnWnpKbXY2M1BSdUVnNFJNamViZWhQWVhOekstRlFlVFVhdzJodnpWLWw5SDJOaDBhVTduNEdGS1FmNmJRZXZ0YVlZck1JMGljOEJRV0NFeF9hT1Y4elQtNlVxTmZiTF82LXZrTjE5ZWgta0c5dw?oc=5",
+  "summary": "Parents urged to check e-bike rules before Christmas 1029 Hot Tomato",
+  "published": "2026-12-14T01:17:50+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "1029 Hot Tomato",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.hottomato.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Train track vigilance: even familiar crossings can be fatal",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWVjMGtOX3RtblpZemxiQ25KQjZSbzRtcmtwcDF5QXV0UmFjekNHVnZ2blRlN2FmYjlKUklVVzA1Vy00bjRIU3llbDNmSmJKek9xWTMyRzZBOFluRi04ZE1aTVFTaVNickxGSHZSWVVFMTh2TGdDR1E3Tzlzb3NHeGFHUjNDTi0zU3pTYzlMbXdueFNyM1NqXzV3aVdqMkZUWHpLT0FVUFFqUXlSWnlxcA?oc=5",
+  "summary": "Train track vigilance: even familiar crossings can be fatal Newcastle Herald",
+  "published": "2026-12-13T23:19:14+00:00",
+  "first_seen": "2026-12-14T08:53:41+00:00",
+  "source": "Newcastle Herald",
+  "found_via": "Google News - Walking",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.newcastleherald.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Walking"
+  ],
+  "tags": [
+   "Walking"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "500 illegal e-bikes and e-scooters destroyed",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOanhNbFppSktFT0xSWnJIVE16NFYyc3RiT3phUzA0TlE1U3dyU3RGZVE3SUVUUElWQlNQanlLeUFYS251SnZrbndXZ3RjRllwOVJNVjg0cERwQ0pDZ0FVTDlXaUU4MV9vcVM1UFlSbHlCOGVIdloxREE0MW1YcG1lV2RmRFMwUl83ZHVUMmpMdmNiUQ?oc=5",
+  "summary": "500 illegal e-bikes and e-scooters destroyed https://newsreel.com.au/",
+  "published": "2026-12-13T23:01:57+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "https://newsreel.com.au/",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://newsreel.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Council backs 12-month entertainment precinct trial",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGlkSGgtV0ZVbFNmOWVhd2NRSWtVekR1VGprcE9fNG5JVGVwTVEyWWN0WnJqTHlKeDg4cXJma2ZHd0RWRWtURjRnU2E5ajZnQk03TnY1b29qZmFhQ0luY3NTaFhjUGpHakp2bkZJd25KNGFOdWZmRVQ0b1Q2eGlKX1owR3F0a1FOQThB?oc=5",
+  "summary": "Council backs 12-month entertainment precinct trial Council Magazine",
+  "published": "2026-12-13T20:51:24+00:00",
+  "first_seen": "2026-12-14T08:53:46+00:00",
+  "source": "Council Magazine",
+  "found_via": "Google News - High streets",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://councilmagazine.com.au",
+  "google_news": true,
+  "search_tags": [
+   "High Streets"
+  ],
+  "tags": [
+   "High Streets"
+  ],
+  "regions": []
+ },
+ {
+  "title": "‘Limited’: New report reveals risks of housing pressure move",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDkzTFNWSk5tbXp5bHN0LVNfQUcxWXBkcXhTWXhIaTFwbW15NFVUeXVjUmJoWGsxay1sbllzVEF2UkdzRjZ0M0dMRXZnODNxNDJnZVFpQ3BIbDRWWmxSUHM2Zjd2TXoxSHZYMjd0aW1SdDdpLWMyc0FLSHRQLUxwRXBlTDgxSzNSSlpWemFIZWtoSWhPaGtiOA?oc=5",
+  "summary": "‘Limited’: New report reveals risks of housing pressure move Real Estate",
+  "published": "2026-12-13T20:22:20+00:00",
+  "first_seen": "2026-12-14T08:53:52+00:00",
+  "source": "Real Estate",
+  "found_via": "Google News - Research",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.realestate.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Research"
+  ],
+  "tags": [
+   "Research"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Wiggs Lane Speed Limit",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50alBfNUtMT3V5XzQ2X0tPSFE3bWRlcmdUalp5Y3pvQ2ZkVTJ6OERJTGVnd3RwWE1TM0Q4SVFZVTVBWWNvMmJiS09Id1JSVGVPVGJZX0dJb2NoUEN1akNsajFiQQ?oc=5",
+  "summary": "Wiggs Lane Speed Limit 95.3 Coast FM",
+  "published": "2026-12-13T20:13:15+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "95.3 Coast FM",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://coast.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Councillors blindsided by plan for ratepayers to help fund new tram",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcUZ6b3RnSU00ZFpJN2dXUjNqZkVncm5NYWtBUnJwa2kxODZidzVDeTJqS0lCVXZTMVg4Z3RibzFOU05HUENoZE1GY1RRRFVlWmtXV1B3OERNSEVlNW9rZ1lrQTZweW1HY1dFSXBHTjNtWEQ1MzI3RkZrQ1o3V3ZQWGRpM3hqYVdJQ21aUUFfMTkza3VaQ2FxZ1BVMFNGRlJ2YlJueUJEME1hWnAwdUpiNEhESzJ1OGpVUDZfazY4Ny1BcExIN0RjNnlpTlQwbFFXVGM0b2o5RmpjUUpua0s3NVU0ZmcyZkJaZ2RSX3oxb0FCLTBiNVVlWHBCbFY1WE54NGJXMkJkSTlld0kzZklvMzFRb0hDcEs3ZEE?oc=5",
+  "summary": "Councillors blindsided by plan for ratepayers to help fund new tram Gold Coast Bulletin",
+  "published": "2026-12-13T20:01:37+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "Gold Coast Bulletin",
+  "found_via": "Google News - Public transport",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.goldcoastbulletin.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "I flew long-haul after major ankle surgery. Here’s how the airlines handled it",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW1NSjUtVWhKa3FuMDVablBCc1ktbXFvU1hJQ0Y4LTEtRERZSkdTQTA4YlJRa0FELS1MV3QxTmFWUmhubEJ2dTRTY3JQQTQ5RDNRTDZKTURQS0MyejkzQVpLVkdRejJiSWM0aTdERDFBb2JFRlFJY19GWTl4Q1dVNjMwdE5SMHMyZEJra3MzZ3lWS1ZRd0FIckJycEV4RHVaYXVJTnB5UE5zMmJFYk1CbEZCY3JRR2ljSVZxS2J5SE1QdFktTDUzWTZlTGNwLXY1WTFMb2pWOEJteUFzM3JudURiRDk?oc=5",
+  "summary": "I flew long-haul after major ankle surgery. Here’s how the airlines handled it SMH.com.au",
+  "published": "2026-12-13T18:00:00+00:00",
+  "first_seen": "2026-12-14T08:53:50+00:00",
+  "source": "SMH.com.au",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.smh.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility"
+  ],
+  "regions": [
+   "NSW"
+  ]
+ },
+ {
+  "title": "How a mother’s heartbreak could save young lives",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSjFocE5tNEpPZFVFdUVHa1VfbDhoM1U4QWplOGZMVWplb21IN212VjJOM01OdnlmR0xIeDBpYm8tV1N0cHh5Uk5QWUpYMjMzY09qLVVseDlqNFFzYS1IQURQSEZJVlE2MlNSOW1yYkJHamVWWW5HbW84Y3dnSDRBZTduQmRhZk9qdG1rNENOVFpfVWJlUlVJdHQxbVJmNUJEeHg5dEp6R0NPMlkzUzJYUGtyM1BkUHhoeDVqaUZsbTFDUjdpRW9waE9NZTdNSjlUV3RhTFFiSXBLczRTa0pDWlhkUDN1dEw3UFRBYTVFMjdjaTF5SlJhejBMRUVqOFpfSzViQVVoaEc?oc=5",
+  "summary": "How a mother’s heartbreak could save young lives The Weekly Times",
+  "published": "2026-12-13T14:01:50+00:00",
+  "first_seen": "2026-12-14T08:53:43+00:00",
+  "source": "The Weekly Times",
+  "found_via": "Google News - Road safety",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.weeklytimesnow.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Road Safety"
+  ],
+  "tags": [
+   "Road Safety"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Santa giveth, Purdie taketh away: Warning as 800 illegal e-bikes seized",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQam0ya1l3amRLcFBlZWJqODFqQUVLNG5nX3I2S2JQMFNyeWd3MG9KY0M4YjFwV2sxZWE2eWZlNlBMcnBqU2VZN1JNc2gyM3pnTnpCZ3hlcUhtM1JXbnZRVHFtZFMxblBkTGlra2dmbDh4amZ1R3FLRFJHOEJvWUFuVFJyaGNEMXNBV29UZlRCMkpkcG1POUY3ZVN6N3NfT2d6cl9OeXNDNV8wcmlvWE1LZ0RJazVYU0o3d0FhVTFUVmp3VUNJVThzZGp2RnZZYWNZZWVDNUtxVGEzRDNmR24xbGxoa2VjbHFLSWJqU0VnYnBaVFVaRzhNYWRrVDREaENubWdOS0JvSzVnNnM?oc=5",
+  "summary": "Santa giveth, Purdie taketh away: Warning as 800 illegal e-bikes seized The Courier Mail",
+  "published": "2026-12-13T12:02:20+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "The Courier Mail",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.couriermail.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility"
+  ],
+  "regions": [
+   "QLD"
+  ]
+ },
+ {
+  "title": "E-scooter rider reported at Modbury",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemNsSmdGSHJ2Z0xhWWcyblRKTS1temRIanAySnpJcjFUMk9CQXhrczR2OEJEd2tqaEtSNGF6NXhQaTVBc3ZMMk55b2ZtNmpaMlkzSkZsYWN3anlYek9wOEJtWG5lU2liM2xXZUc3dkQ1YWx1RlZqQ21IVlJyOVh3bXIwcHRVTGN6UWt4a0Q4OGZoTkYxc2RidUJR?oc=5",
+  "summary": "E-scooter rider reported at Modbury SAPOL - Home",
+  "published": "2026-12-13T08:49:37+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "SAPOL - Home",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.police.sa.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Micromobility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Governor-general shares first photos of Helen Haines since alleged attack",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWmFtUDRXOGhKVGhpanFUU0ZUVjg0TFBmTEJWcUs5RVFkanlQaGNBbU9tclB3Tkp1OHJGUGM2ZHBLaUEtaXlHbXpLMS14VHhHeXpCci1UQ3VWNkJ5TnJHRmFhbGtfdmwzQkJJazBuSHFrVi0xeWtLVkxQNkF3bXZsRjc5aw?oc=5",
+  "summary": "Governor-general shares first photos of Helen Haines since alleged attack ABC News & Headlines – Australian Broadcasting Corporation",
+  "published": "2026-12-13T08:41:23+00:00",
+  "first_seen": "2026-12-14T08:53:50+00:00",
+  "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+  "found_via": "Google News - Accessibility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.abc.net.au",
+  "google_news": true,
+  "search_tags": [
+   "Accessibility"
+  ],
+  "tags": [
+   "Accessibility"
+  ],
+  "regions": []
+ },
+ {
   "title": "Mum could face ‘lifelong pain’ from e-scooter hit-run",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVndabWJRNkZFQmJMQ0x0TW95TURDbmwwekVjaTlIQ3dkQnNla25oaWtOS2s5amdDZnZhdVpWRmtGNXZuaFFkTXRZYVJuTTZ6SGRQRTF4MEVhVGxkUkhuQ3JxNklHb01KM210emR4cWItQjdXbXNUUkhrYzBnYXVNN2lEQUdueUhiMUkwa0Q0M3p6aXdILWJXNW5jUTFnYlNsQ3ZsYmpjeGtqSEVzQm5KQXFmOXZ0QXFtRDV2NjNTVmJkUHR0Z0s4SkNESXZQdkZ3MXc?oc=5",
   "summary": "Mum could face ‘lifelong pain’ from e-scooter hit-run Nine.com.au",
@@ -42,6 +637,27 @@
   "regions": [
    "VIC"
   ]
+ },
+ {
+  "title": "Tiny Pheasant Point cliff block raises a bigger question about public land",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeTc0elpxS1BlcWZ5T0pueE9ORkxBNDMzREgwM3VsZFAyVmVXVHJ2Mk5HbGpCZExVZjNoQ05Sb1RmQ3o5VVM3RXlCbkJ2dV9wemFfdktJX1dtMmd5MWRkWjViTDZRRThiTzdKMnJfRXNscDBIRkpnNTlsTVJ5NmNGaDg3TmlYZFNGNWRTWEczNVlDRVd0NnBpNXliVVBES2loYUthM1UyQVJPdy1IM3NINTNJdHpFY3I5TXZWSHBfNWxWMEFTMm9Bamt6Mk5UcjdMTVhR?oc=5",
+  "summary": "Tiny Pheasant Point cliff block raises a bigger question about public land The Bugle app",
+  "published": "2026-12-13T07:41:22+00:00",
+  "first_seen": "2026-12-14T08:53:48+00:00",
+  "source": "The Bugle app",
+  "found_via": "Google News - Zoning",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://thebuglenews.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Zoning"
+  ],
+  "tags": [
+   "Zoning"
+  ],
+  "regions": []
  },
  {
   "title": "Mum badly hurt after being hit by e-scooter",
@@ -1395,6 +2011,31 @@
   ],
   "regions": [
    "QLD"
+  ]
+ },
+ {
+  "title": "Police watchdog investigates after 15-year-old e-bike rider dies in crash",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPem5uU3ZpMTdzT282V19GNmFFTHpUV2JkeWJfa21qNHNhUVRYa2NiQTJEZnl5QTUyVlpxaTY4REkyRFJ1QmY0T241dC16NTVKQUttQ19WVmdGVVVMMEh0OEkyV2IzeVN6SmZFQzhQektjSWdxT0pDd2ZIcTF1dWdiOTlHT050Tkl2ellMelRrZVVqVFVrOGt5UC01dUJXRng3MGQtdVVwVC1xdGdNSEh4SHBHOFdFSVVWVnZ5RF9XZFhYUHBXT1M3VV9xSG0yZjJweVVzd3JjRzVmeWFGNXhuSFM4Wk85bXIyX0ZBUk9yWEZmdDJJa1E?oc=5",
+  "summary": "Police watchdog investigates after 15-year-old e-bike rider dies in crash NT News",
+  "published": "2026-12-10T17:23:51+00:00",
+  "first_seen": "2026-12-14T08:53:42+00:00",
+  "source": "NT News",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.ntnews.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Cycling",
+   "Micromobility",
+   "Road Safety"
+  ],
+  "regions": [
+   "NT"
   ]
  },
  {
@@ -4580,6 +5221,25 @@
   "regions": []
  },
  {
+  "title": "Op-Ed: How Oligarchs Planted a Conservative Judge on the Washington State Supreme Court",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjNkLTJFSDViWlVIWC11UzdtSmxzNkhac2hpRktTeV9VUVg3VV9XaWZCMzgtM01ONlF1dElpZDVkSUtHNFUwc1BYNl9SdEFxanoweFdXYnJiOHVFMkkzdzRTVEdnV2lrbEFwLTIxNFFXa0JSZHFCUGgzS3hJMHVzTWkwQW01U0MxQl9DRjU4RUZoSjBtQlg5bmVrS1pBVGUxZmNqSWVIbnM1VUhsT2lRR3JfbWwwUQ?oc=5",
+  "summary": "Op-Ed: How Oligarchs Planted a Conservative Judge on the Washington State Supreme Court The Urbanist",
+  "published": "2026-12-05T22:27:17+00:00",
+  "first_seen": "2026-12-14T08:53:53+00:00",
+  "source": "The Urbanist",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theurbanist.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
+ },
+ {
   "title": "Woman injured after car collides with gopher on pedestrian crossing",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0RVRGhxR2prazNDVHlHc2pkR013ZFlBX2QtenRDZzFmbURLNzRIR1pwUGd1VjVFa2drRWFTcGpiVWRNdmtubktXWERlQ0NDU3BRZC0xV0VJOW9aUjd5RmdxRU1VMFEwVndNNUZHbDRVN08wQ2tVREJYRXBWWmtZeFR0SVl3SGl5R3hIRnBDMVE3dUlGY3I4d2xLTFpCdnlzcFBzaXZuWkV5NFc0cGhrV0d0MVNBOExJenlvZXJEeEhyajFDQkJCRnZtcU5QdTU1Z2dRX1V2cndmTFRUYjRuOFdxdmpRdVlObWdxYTdCWU5hcWM?oc=5",
   "summary": "Woman injured after car collides with gopher on pedestrian crossing Adelaide Now",
@@ -5495,6 +6155,25 @@
    "High Streets"
   ],
   "regions": []
+ },
+ {
+  "title": "The Homes Act Is the Next Step on the Road to Housing",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkljNWN6MGVHa3RxN1o3by03TU5fLS1qNGZKUVdPemFDTUdvOE9vT044QWo0NkFva2VVLUJJbzN2ckszNUNKTUQzM3JkeDE1RlEtTzVHT2dfajNaelo3c1ROazZaOGpmbGxiWlJaQW5VejNuM3ppZVltdk8xcnZKSXVXV3NMc3pHX2ItSV9wR3V5Zw?oc=5",
+  "summary": "The Homes Act Is the Next Step on the Road to Housing Next City",
+  "published": "2026-12-03T13:00:00+00:00",
+  "first_seen": "2026-12-14T08:53:53+00:00",
+  "source": "Next City",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://nextcity.org",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
  },
  {
   "title": "E-scooter rider critically injured in Dandenong",
