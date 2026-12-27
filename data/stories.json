@@ -1,5 +1,94 @@
 [
  {
+  "title": "Loddon Shire Council moves to reduce aquatic facility operations amid rising costs",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2t3bDRLWlBaQUdNZ1BLSWhtbDMtNEU1UG5RZDJOVmpOR0xheTc4M1g3UTdDZW9ISEUyVXI4RE96N1JYQ2lfd0tkYm5sRmY2OVhrMk5wZzlmQkpYRmZXcFFvNUhCM1p1Rk5ueTc2OXl3SmpBOW5RUkUzNnRhTVRwZDk3N3BCRUFUTXQ4YXBJb1VmRDhXbmZXc1c0ZG95SkZhNWQtTTBheThNOVdJNjVQYkp3TDRrZ3lZ?oc=5",
+  "summary": "Loddon Shire Council moves to reduce aquatic facility operations amid rising costs Australasian Leisure Management Magazine",
+  "published": "2026-12-27T22:44:53+00:00",
+  "first_seen": "2026-12-27T23:29:34+00:00",
+  "source": "Australasian Leisure Management Magazine",
+  "found_via": "Google News - Council finance",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.ausleisure.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Council Finance"
+  ],
+  "tags": [
+   "Council Finance"
+  ],
+  "regions": []
+ },
+ {
+  "title": "Melbourne man dies after Christmas Day e-scooter crash",
+  "link": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966",
+  "summary": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
+  "published": "2026-12-27T22:12:44+00:00",
+  "first_seen": "2026-12-27T23:29:08+00:00",
+  "source": "ABC News VIC",
+  "found_via": "ABC News VIC",
+  "source_type": "News",
+  "filter": true,
+  "fixed_region": "VIC",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Micromobility",
+   "Road Safety"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "Two crashes per day as WA e-rideables crackdown stalls",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1ZLRGhIWWNyUUtQME5qX3Q1YzU2S3RDVGt4TUE0cnRpSFFhdGQzYVIwNTFkWmYzTTQ4LVRLWFM5bVYxVE4ycmNDSldKUDVnbmRCel9BUTV2UFZCVDlJZ3oyWlRmWWtXUGxyZTdFeGZoY2NHTXZEdmxoMTgycVlNQ0JNMDJrRUs5XzZGalZDS2VTU3pBS1Byb2pEMzEwTGNwckQzUjNmalBHMjlxXzk5NkF4UlVDN2VlZ3dOeTY4OFlJSUJKM0p2R0NkT2J2aXhocV9ZSEpCM0xIYmEyQ29FTg?oc=5",
+  "summary": "Two crashes per day as WA e-rideables crackdown stalls The West Australian",
+  "published": "2026-12-27T12:00:00+00:00",
+  "first_seen": "2026-12-27T23:29:26+00:00",
+  "source": "The West Australian",
+  "found_via": "Google News - Micromobility",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://thewest.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Micromobility"
+  ],
+  "tags": [
+   "Micromobility"
+  ],
+  "regions": [
+   "WA"
+  ]
+ },
+ {
+  "title": "Victorian Public Transport Fares: Painful $11.60 Daily Cap",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxNjczSGlUTUdXQ0tZb2doWkxsR0NnUl9tS0RuaWlld0dIRDZpeTdsaWVrNkM0U3hfX0FIek05X0psVU1PdGlPRHNJSkFDVUZRcW5YaVl3cWNOSFd6NHNSX2QtMXh1Mk5nN2pJekIxRFRPZzRUcmtCS0ZaRDg?oc=5",
+  "summary": "Victorian Public Transport Fares: Painful $11.60 Daily Cap NewsCop",
+  "published": "2026-12-27T10:00:03+00:00",
+  "first_seen": "2026-12-27T23:29:27+00:00",
+  "source": "NewsCop",
+  "found_via": "Google News - Public transport",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://newscop.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": []
+ },
+ {
   "title": "Dodgy e-bike sellers face $825k fines or two years jail",
   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNDdEMEdVeUZCZHZEc09lcDRxSGxqd09oclRSajY1eUtnZTR6LV93cE8zcHdkU09hYW04eU8wbHoycXd0cDJqSUNxQXVBdlhvQ2t1NmpmVkFVOUR3MWlCTDRmdTFOVG1pU1RMc0lIWlJJb2NwaWFRTGVJUzhjTlFmM09OQ2Z1VFJqWXNwc2pLdWk4OHZEbVdKdHVWNjZEbmFyekt2a3JCOU5ldVM1QWQtWUY3cGNWZ0Ria1FEYWNuWm1ueVZ0eFZvcGFxbi1SaUQwR1l5ekhpdEh6eHVpT3ZBUnVnS1pYSHQtYUZsSmQ2MTRMWUZlYVp1aWtqZW4?oc=5",
   "summary": "Dodgy e-bike sellers face $825k fines or two years jail The Daily Telegraph",
@@ -3210,6 +3299,27 @@
   ],
   "tags": [
    "Accessibility"
+  ],
+  "regions": []
+ },
+ {
+  "title": "December Council Meeting Round Up",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVBFQTkyYy1YdDNQN2MweVgxVFh6NWFPS3B0R2c0Z3dvV180Y2FVendSTi1HWFN0SzJodU92VXZ0cFNFTlVIQ2ZoaXFfRFowZlh6LXlGb2hFbmZKcTdncmh0UnRIeWxKTHBZMm1INnQtamdRTzFySmJuSjBQMXVjNTlpRmtna3gwSEE?oc=5",
+  "summary": "December Council Meeting Round Up Yass Valley Council",
+  "published": "2026-12-18T05:13:23+00:00",
+  "first_seen": "2026-12-27T23:29:34+00:00",
+  "source": "Yass Valley Council",
+  "found_via": "Google News - Council finance",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.yassvalley.nsw.gov.au",
+  "google_news": true,
+  "search_tags": [
+   "Council Finance"
+  ],
+  "tags": [
+   "Council Finance"
   ],
   "regions": []
  },
