@@ -1,5 +1,73 @@
 [
  {
+  "title": "Half a million revellers expected in Melbourne for NYE",
+  "link": "https://www.watoday.com.au/national/half-a-million-revellers-expected-in-melbourne-for-nye-20261231-p61pk6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+  "summary": "More than 500,000 people are expected to gather along the Yarra River to ring in the new year, with major pedestrian and traffic restrictions in place.",
+  "published": "2026-12-31T08:01:50+00:00",
+  "first_seen": "2026-12-31T08:57:23+00:00",
+  "source": "WAtoday",
+  "found_via": "WAtoday",
+  "source_type": "News",
+  "filter": true,
+  "fixed_region": "WA",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [],
+  "tags": [
+   "Walking"
+  ],
+  "regions": [
+   "WA",
+   "VIC"
+  ]
+ },
+ {
+  "title": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+  "link": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+  "summary": "Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.",
+  "published": "2026-12-31T06:30:30+00:00",
+  "first_seen": "2026-12-31T08:57:21+00:00",
+  "source": "ABC News VIC",
+  "found_via": "ABC News VIC",
+  "source_type": "News",
+  "filter": true,
+  "fixed_region": "VIC",
+  "publisher_site": "",
+  "google_news": false,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
+  "title": "How to get half-price public transport fares for two more years",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHkySWFCeTRYa3RZM010YXF1ZzFIcmFBRmFJWGFqZ2J1MXhSUzhuMU9zUnJuSmZaMjVCeXhKSzhEaVlTc3hkY0piSGVqVnVfYkRuVlZqM0lNUW9oODZRd2tQald3MEVadnM1b191SmFZTmR6enNDUnZYT0FBczJSdVRrcUFjeTdiV0pKdEdpMDZ1cGI3OUI3WUNfRUVpOVhTYTMyNHZMZGxPZ1MwSlJVVmJsQUZxNDJqdmVUc0ZKLUh4ODZuUnpN?oc=5",
+  "summary": "How to get half-price public transport fares for two more years The Age",
+  "published": "2026-12-31T04:00:00+00:00",
+  "first_seen": "2026-12-31T08:57:38+00:00",
+  "source": "The Age",
+  "found_via": "Google News - Public transport",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.theage.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Public Transport"
+  ],
+  "tags": [
+   "Public Transport"
+  ],
+  "regions": [
+   "VIC"
+  ]
+ },
+ {
   "title": "Free New Year’s Eve public transport – within normal limits",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0FxMHBpNUwwaml6Skt4Ykx6eWgyVXdQTzBYc0xpWXpRNlRNbzdEOWN0dDdPWUJfaTJtOFZxc1FvclEyaHBleFJVQ1lzblFjMUxoRUJxNDY0VXVXRmhEZldBTTV5TzllbnR6MXRjRHpUZkxhaDFDamVoQUVubmpZWGlmdnM1SjZPNFpjWjFDYzZ5QS1YclVGbDNGazNBU3dwdkE?oc=5",
   "summary": "Free New Year’s Eve public transport – within normal limits Gympie Today",
@@ -19,6 +87,25 @@
    "Public Transport"
   ],
   "regions": []
+ },
+ {
+  "title": "Gallery of Call for submissions: Aurelia Institute Prize in Design for Space Urbanism - 1",
+  "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNTTNheWNhNDczSUlOcGNlV0E2Y3RmX2ZYX1lnZjA3dDc2TF8yUm5mTlJ3NWxMU0l3ckV3eC15TWw0QVlVM0FXSWpRbE5ySkN6TkdGbUtJRV9xclF5em44VjczUS1UTFhrTTNlQUhMbDduRGVBcDFMblRXYmFEcVhydXVOaDRkbnBNclBHT2FkeGtpLWRGZnNEdEx3SGdveVM0bVFEVEpxWjA2UEhuaXFmTHpnOURhOXVLQXBGQlJXa2g0NHRIRlo0LVNUTVRkOHlGZXI2Zmdzel8tVlNjTTNwVGlsSUtvQXhrMWxTZU5WTi1aNVBDRXEtdV9jQUVDdWVONTJpWnV3ZGFXMUhza25ETHRYTWl6OVB4TVk3UEc3LUlMVFlhajdCblQzaG83MHVRRnViUWtfQQ?oc=5",
+  "summary": "Gallery of Call for submissions: Aurelia Institute Prize in Design for Space Urbanism - 1 ArchDaily",
+  "published": "2026-12-31T00:06:02+00:00",
+  "first_seen": "2026-12-31T08:57:48+00:00",
+  "source": "ArchDaily",
+  "found_via": "Google News - Urbanism",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://www.archdaily.com",
+  "google_news": true,
+  "search_tags": [],
+  "tags": [],
+  "regions": [
+   "International"
+  ]
  },
  {
   "title": "‘We have everything else’: Melbourne’s $5m NYE party, fireworks times, free trains and lockout warning",
@@ -15277,6 +15364,29 @@
   "regions": [
    "International"
   ]
+ },
+ {
+  "title": "Local government stakeholders respond to funding inquiry",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTEpiclk3R0VsNHJ5Z1ZoNm5xNDBCa3NORE1BZlJvUGcwZDlYOEYzMVpvZ1hoZWtvR0gteE50WGFON3dRc3BRbkJ0LW5WLXlobzJ3T1dPaHhmT1lZV3dpR3M2cnd5a21zd1JPTTJLTkU1MGdyYUw5aTNlbEhVVEI1dW1VQWZzSVRYZk5TXzM3TGxGdw?oc=5",
+  "summary": "Local government stakeholders respond to funding inquiry Council Magazine",
+  "published": "2026-12-02T08:00:00+00:00",
+  "first_seen": "2026-12-31T08:57:45+00:00",
+  "source": "Council Magazine",
+  "found_via": "Google News - Council finance",
+  "source_type": "News",
+  "filter": false,
+  "fixed_region": null,
+  "publisher_site": "https://councilmagazine.com.au",
+  "google_news": true,
+  "search_tags": [
+   "Council Finance"
+  ],
+  "tags": [
+   "Funding",
+   "Policy",
+   "Council Finance"
+  ],
+  "regions": []
  },
  {
   "title": "2, 1 Bedroom Free Standing Houses for Sale in Heathcote South, VIC, 3523 - Domain.com.au",
